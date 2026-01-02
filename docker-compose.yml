@@ -1,0 +1,17 @@
+# docker-compose.yml
+# Fichier généré pour le TP27 - Test de charge et Observabilité
+# Modifié pour le dossier tp27
+version: '3.8'
+services:
+  book-service:
+    build: ./book-service
+    ports:
+      - "8080:8080"
+    environment:
+      - SPRING_PROFILES_ACTIVE=docker
+  pricing-service:
+    build: ./pricing-service
+    ports:
+      - "8081:8081"
+    environment:
+      - SPRING_PROFILES_ACTIVE=docker
